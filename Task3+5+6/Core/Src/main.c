@@ -95,7 +95,7 @@ int main(void)
 
   /* Configure the system clock */
   SystemClock_Config();
-   * END SysInit */
+   /* END SysInit */
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
